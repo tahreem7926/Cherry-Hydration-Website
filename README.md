@@ -43,3 +43,7 @@ _No deployment or live link is available. Please open the files locally to explo
 
 - **All product images are AI-generated.** This is a mock website for learning and demonstration only; products and brand are fictional.
 - **Product Categories:** The site features individual pages for different types of skincare products, including Serums, Moisturizers,etc. Each product has a description that appears when you hover over its image.
+
+  ## 📄 License
+
+Educational project
