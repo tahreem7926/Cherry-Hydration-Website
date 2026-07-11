@@ -20,8 +20,8 @@ Cherry-Hydration is an educational project built with HTML, CSS, and a touch of 
 
 ## Languages Used
 
-- **HTML**
-- **CSS**
+- **HTML5**
+- **CSS3**
 - **JavaScript** (basic usage)
 - **AI-generated images** (for all product visuals)
 - **BootStrap**
@@ -31,6 +31,7 @@ Cherry-Hydration is an educational project built with HTML, CSS, and a touch of 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/tahreem7926/Cherry-Hydration.git
+   cd Cherry-Hydration-Website
    ```
 2. **Open the project:**
    - Navigate to the project folder.
