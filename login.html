@@ -12,6 +12,10 @@
             --white: #ffffff;
         }
 
+        html, body {
+            height: 100%;
+        }
+
         body {
             background-image: url('https://thumbs.dreamstime.com/b/cherries-coquette-ribbon-bow-seamless-pattern-sweet-red-cherry-pastel-aesthetic-wallpaper-trendy-retro-vintage-style-cute-322549201.jpg');
             background-size: cover;
@@ -19,10 +23,17 @@
             background-attachment: fixed;
             min-height: 100vh;
             display: flex;
-            align-items: center;
-            justify-content: center;
+            flex-direction: column;
             font-family: 'Helvetica Neue', Arial, sans-serif;
             margin: 0;
+            padding: 0;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             padding: 1rem;
         }
 
@@ -218,59 +229,70 @@
                 opacity: 1;
             }
         }
+
+        footer {
+            text-align: center;
+            color: #ffffff;
+            border-top: 3px solid #c9184a;
+            padding: 20px 0;
+            margin-top: 20px;
+            background-color: #333;
+        }
     </style>
 </head>
 <body>
-    <div class="welcome-screen">
-        <div class="welcome-content">
-            <div class="welcome-logo">🍒</div>
-            <h1 class="welcome-title">Cherry Hydration</h1>
-            <p class="welcome-subtitle">Nourish Your Skin</p>
+    <div class="main-content">
+        <div class="welcome-screen">
+            <div class="welcome-content">
+                <div class="welcome-logo">🍒</div>
+                <h1 class="welcome-title">Cherry Hydration</h1>
+                <p class="welcome-subtitle">Nourish Your Skin</p>
+            </div>
         </div>
-    </div>
 
-    <div class="success-message" id="successMessage">
-        <p class="m-0">Successfully logged in! Redirecting...</p>
-    </div>
+        <div class="success-message" id="successMessage">
+            <p class="m-0">Successfully logged in! Redirecting...</p>
+        </div>
 
-    <div class="auth-container" id="loginForm">
-        <h2 class="text-center mb-4">Welcome Back</h2>
-        <form onsubmit="handleSubmit(event, true)">
-            <div class="input-container">
-                <span class="input-icon">🌷</span>
-                <input type="email" class="form-control" placeholder="Email" required>
-            </div>
-            <div class="input-container">
-                <span class="input-icon">🌹</span>
-                <input type="password" class="form-control" placeholder="Password" required>
-            </div>
-            <button type="submit" class="btn btn-pink w-100 mb-3">Login</button>
-            <p class="text-center">Don't have an account? <a href="#" onclick="toggleForms()" class="link-pink">Sign Up</a></p>
-        </form>
-    </div>
+        <div class="auth-container" id="loginForm">
+            <h2 class="text-center mb-4">Welcome Back</h2>
+            <form onsubmit="handleSubmit(event, true)">
+                <div class="input-container">
+                    <span class="input-icon">🌷</span>
+                    <input type="email" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="input-container">
+                    <span class="input-icon">🌹</span>
+                    <input type="password" class="form-control" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn btn-pink w-100 mb-3">Login</button>
+                <p class="text-center">Don't have an account? <a href="#" onclick="toggleForms()" class="link-pink">Sign Up</a></p>
+            </form>
+        </div>
 
-    <div class="auth-container" id="signupForm">
-        <h2 class="text-center mb-4">Create Account</h2>
-        <form onsubmit="handleSubmit(event, false)">
-            <div class="input-container">
-                <span class="input-icon">🌸</span>
-                <input type="text" class="form-control" placeholder="Full Name" required>
-            </div>
-            <div class="input-container">
-                <span class="input-icon">🌷</span>
-                <input type="email" class="form-control" placeholder="Email" required>
-            </div>
-            <div class="input-container">
-                <span class="input-icon">🌺</span>
-                <input type="password" class="form-control" placeholder="Password" required>
-            </div>
-            <div class="input-container">
-                <span class="input-icon">🌹</span>
-                <input type="password" class="form-control" placeholder="Confirm Password" required>
-            </div>
-            <button type="submit" class="btn btn-pink w-100 mb-3">Sign Up</button>
-            <p class="text-center">Already have an account? <a href="#" onclick="toggleForms()" class="link-pink">Login</a></p>
-        </form>
+        <div class="auth-container" id="signupForm">
+            <h2 class="text-center mb-4">Create Account</h2>
+            <form onsubmit="handleSubmit(event, false)">
+                <div class="input-container">
+                    <span class="input-icon">🌸</span>
+                    <input type="text" class="form-control" placeholder="Full Name" required>
+                </div>
+                <div class="input-container">
+                    <span class="input-icon">🌷</span>
+                    <input type="email" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="input-container">
+                    <span class="input-icon">🌺</span>
+                    <input type="password" class="form-control" placeholder="Password" required>
+                </div>
+                <div class="input-container">
+                    <span class="input-icon">🌹</span>
+                    <input type="password" class="form-control" placeholder="Confirm Password" required>
+                </div>
+                <button type="submit" class="btn btn-pink w-100 mb-3">Sign Up</button>
+                <p class="text-center">Already have an account? <a href="#" onclick="toggleForms()" class="link-pink">Login</a></p>
+            </form>
+        </div>
     </div>
 
     <script>
