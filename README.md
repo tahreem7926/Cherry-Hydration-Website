@@ -1,4 +1,4 @@
-# Cherry-Hydration
+# Cherry Hydration
 
 Cherry-Hydration is an educational project built with HTML, CSS, and a touch of JavaScript. The website is a mock skincare brand designed to learn basic front-end skills while simulating a real-world e-commerce experience.
 
