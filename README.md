@@ -24,7 +24,7 @@ Cherry-Hydration is an educational project built with HTML, CSS, and a touch of 
 - **CSS3**
 - **JavaScript** (basic usage)
 - **AI-generated images** (for all product visuals)
-- **BootStra**
+- **BootStrap**
 
 ## Getting Started
 
