@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<style>
+  .bn-bar { font: 500 11.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8a93b2; }
+  .bn-cat { font: 600 11px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #e0af68; letter-spacing: 2px; }
+  .bn-ttl { font: 700 34px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; }
+  .bn-dsc { font: 400 15px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #8a93b2; }
+  .bn-tag { font: 500 12px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  .bn-shine { animation: bn-sweep 6s ease-in-out infinite; }
+  .bn-pulse { animation: bn-p 2.4s ease-in-out infinite; }
+  .bn-blink { animation: bn-p 2.4s ease-in-out infinite; }
+  .bn-up { transform-box: fill-box; transform-origin: 50% 100%; animation: bn-up 3.2s ease-in-out infinite alternate; }
+  .bn-draw { stroke-dasharray: 140; animation: bn-draw 3.2s ease-in-out infinite alternate; }
+  .bn-dash { animation: bn-dash 1.2s linear infinite; }
+  .bn-tick { stroke-dasharray: 14; stroke-dashoffset: 14; animation: bn-tick 2.7s ease infinite; }
+  .bn-in { opacity: 0; animation: bn-in .7s ease forwards; }
+  @keyframes bn-sweep { 0% { transform: translateX(-200px); } 60%,100% { transform: translateX(1100px); } }
+  @keyframes bn-p { 50% { opacity: .3; } }
+  @keyframes bn-up { from { transform: scaleY(.55); } to { transform: scaleY(1); } }
+  @keyframes bn-draw { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
+  @keyframes bn-dash { to { stroke-dashoffset: -18; } }
+  @keyframes bn-tick { 0%, 15% { stroke-dashoffset: 14; } 35%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 14; } }
+  @keyframes bn-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  
+  .bb-steam path { animation: bb-steam 2.4s ease-in-out infinite; opacity: 0; }
+  @keyframes bb-steam { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: .7; } 100% { opacity: 0; transform: translateY(-10px); } }
+</style>
+<defs>
+  <linearGradient id="bn-sh" x1="0" x2="1"><stop offset="0" stop-color="#e0af68" stop-opacity="0"/><stop offset=".5" stop-color="#e0af68" stop-opacity=".9"/><stop offset="1" stop-color="#e0af68" stop-opacity="0"/></linearGradient>
+  <radialGradient id="bn-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e0af68" stop-opacity=".16"/><stop offset="1" stop-color="#e0af68" stop-opacity="0"/></radialGradient>
+  <pattern id="bn-grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1e2740"/></pattern>
+  <clipPath id="bn-c"><rect width="900" height="260" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#bn-c)">
+  <rect width="900" height="260" fill="#0f1524"/>
+  <rect x="620" y="36" width="280" height="224" fill="url(#bn-grid)" opacity=".7"/>
+  <circle cx="780" cy="170" r="150" fill="url(#bn-glow)"/>
+  <rect width="900" height="36" fill="#161e33"/>
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#1e2740"/>
+  <circle cx="20" cy="18" r="5" fill="#f7768e"/><circle cx="37" cy="18" r="5" fill="#e0af68"/><circle cx="54" cy="18" r="5" fill="#9ece6a"/>
+  <text x="450.0" y="22" text-anchor="middle" class="bn-bar">~/cherry-hydration-website</text>
+  <text x="880" y="22" text-anchor="end" class="bn-bar">@tahreem7926</text>
+  <rect y="257" width="900" height="3" fill="#e0af68" fill-opacity=".25"/>
+  <rect class="bn-shine" x="0" y="257" width="160" height="3" fill="url(#bn-sh)"/>
+  <g class="bn-in">
+    <circle cx="44" cy="74" r="4" fill="#e0af68" class="bn-pulse"/>
+    <text x="56" y="78" class="bn-cat">APPS &amp; WEB</text>
+    <text x="40" y="124" class="bn-ttl">Cherry Hydration</text>
+  </g>
+  <g class="bn-in" style="animation-delay:.2s"><text x="40" y="160" class="bn-dsc"><tspan x="40" dy="0">Front-end for a mock skincare brand, simulating an e-commerce</tspan><tspan x="40" dy="22">experience.</tspan></text></g>
+  <g class="bn-in" style="animation-delay:.4s"><rect x="40" y="208" width="52" height="26" rx="7" fill="#e0af68" fill-opacity=".1" stroke="#e0af68" stroke-opacity=".35"/><text x="51" y="225.5" class="bn-tag" fill="#e0af68">HTML</text><rect x="100.4" y="208" width="45" height="26" rx="7" fill="#e0af68" fill-opacity=".1" stroke="#e0af68" stroke-opacity=".35"/><text x="111.4" y="225.5" class="bn-tag" fill="#e0af68">CSS</text><rect x="153.2" y="208" width="37" height="26" rx="7" fill="#e0af68" fill-opacity=".1" stroke="#e0af68" stroke-opacity=".35"/><text x="164.2" y="225.5" class="bn-tag" fill="#e0af68">JS</text></g>
+  <rect x="728" y="112" width="140" height="110" rx="10" fill="#0b0f1a" stroke="#1e2740"/><path d="M728,130 L728,122 Q728,112 738,112 L858,112 Q868,112 868,122 L868,130 Z" fill="#161e33"/><circle cx="740" cy="121" r="3" fill="#f7768e"/><circle cx="750" cy="121" r="3" fill="#e0af68"/><circle cx="760" cy="121" r="3" fill="#9ece6a"/><rect x="742" y="150" width="12" height="12" rx="3" fill="none" stroke="#e0af68" stroke-width="1.6"/><path d="M744.5,156 l3,3 l5,-6" stroke="#e0af68" stroke-width="2" fill="none" stroke-linecap="round" class="bn-tick" style="animation-delay:0.0s"/><rect x="762" y="153" width="70" height="6" rx="3" fill="#3a4566"/><rect x="742" y="172" width="12" height="12" rx="3" fill="none" stroke="#e0af68" stroke-width="1.6"/><path d="M744.5,178 l3,3 l5,-6" stroke="#e0af68" stroke-width="2" fill="none" stroke-linecap="round" class="bn-tick" style="animation-delay:0.9s"/><rect x="762" y="175" width="56" height="6" rx="3" fill="#3a4566"/><rect x="742" y="194" width="12" height="12" rx="3" fill="none" stroke="#e0af68" stroke-width="1.6"/><path d="M744.5,200 l3,3 l5,-6" stroke="#e0af68" stroke-width="2" fill="none" stroke-linecap="round" class="bn-tick" style="animation-delay:1.8s"/><rect x="762" y="197" width="42" height="6" rx="3" fill="#3a4566"/><g transform="translate(680,222) scale(1.4)"><g>
+  <ellipse cx="0" cy="1" rx="17" ry="2.5" fill="#000" opacity=".35"/>
+  <g class="bb-steam"><path d="M-6,-36 q-3,-5 0,-10 q3,-5 0,-10" stroke="#c0caf5" stroke-width="1.6" fill="none" stroke-linecap="round" style="animation-delay:0.0s"/><path d="M0,-36 q-3,-5 0,-10 q3,-5 0,-10" stroke="#c0caf5" stroke-width="1.6" fill="none" stroke-linecap="round" style="animation-delay:0.8s"/><path d="M6,-36 q-3,-5 0,-10 q3,-5 0,-10" stroke="#c0caf5" stroke-width="1.6" fill="none" stroke-linecap="round" style="animation-delay:1.6s"/></g>
+  <path d="M14,-24 q11,0 11,9 q0,9 -11,9" stroke="#e6e9f5" stroke-width="4" fill="none"/>
+  <rect x="-15" y="-32" width="30" height="32" rx="6" fill="#e6e9f5"/>
+  <ellipse cx="0" cy="-31" rx="13" ry="2.6" fill="#7a5233"/>
+  <rect x="-15" y="-8" width="30" height="5" fill="#7aa2f7" opacity=".5"/>
+  <circle cx="-5" cy="-19" r="1.8" fill="#0b0f1a"/><circle cx="5" cy="-19" r="1.8" fill="#0b0f1a"/>
+  <circle cx="-9" cy="-14" r="2" fill="#f7768e" opacity=".5"/><circle cx="9" cy="-14" r="2" fill="#f7768e" opacity=".5"/>
+  <g class=""><path d="M-4,-12 Q0,-8 4,-12" stroke="#0b0f1a" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+</g></g>
+</g>
+<rect x=".5" y=".5" width="899" height="259" rx="16" fill="none" stroke="#1e2740"/>
+</svg>

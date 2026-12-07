@@ -1,6 +1,13 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Cherry Hydration: Front-end for a mock skincare brand, simulating an e-commerce experience.">
+</p>
+
 # Cherry-Hydration
 
 Cherry-Hydration is an educational project built with HTML, CSS, and a touch of JavaScript. The website is a mock skincare brand designed to learn basic front-end skills while simulating a real-world e-commerce experience.
+
+<!-- Screenshot: save one as assets/screenshot.png (suggested: the home page and a product category page),
+     then replace this comment with: <p align="center"><img src="assets/screenshot.png" width="85%" alt="Cherry Hydration screenshot"></p> -->
 
 ## Features
 
@@ -30,12 +37,12 @@ Cherry-Hydration is an educational project built with HTML, CSS, and a touch of 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/tahreem7926/Cherry-Hydration.git
+   git clone https://github.com/tahreem7926/Cherry-Hydration-Website.git
    cd Cherry-Hydration-Website
    ```
 2. **Open the project:**
    - Navigate to the project folder.
-   - Open `index.html` (the welcome page) in your browser.
+   - Open `login.html` (the welcome and sign-in page) in your browser.
 
 _No deployment or live link is available. Please open the files locally to explore the website._
 
@@ -44,6 +51,10 @@ _No deployment or live link is available. Please open the files locally to explo
 - **All product images are AI-generated.** This is a mock website for learning and demonstration only; products and brand are fictional.
 - **Product Categories:** The site features individual pages for different types of skincare products, including Serums, Moisturizers,etc. Each product has a description that appears when you hover over its image.
 
-  ## 📄 License
+## 📄 License
 
 Educational project
+
+---
+
+<p align="center"><sub>Part of the work at <a href="https://github.com/tahreem7926">github.com/tahreem7926</a></sub></p>
